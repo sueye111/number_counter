@@ -3,19 +3,17 @@
 Build the package:
 
     cd ~/ros2_ws
-    colcon build --packages-select number_counter
+    colcon build --packages-select my_cpp_pkg
     source install/setup.bash
 
-Run the number publisher (Terminal 1):
+Run the C++ node:
 
-    ros2 run number_counter number_publisher
+    ros2 run my_cpp_pkg cpp_node
 
-Run the number counter (Terminal 2):
+Run the robot news station:
 
-    ros2 run number_counter number_counter
+    ros2 run my_cpp_pkg robot_news_station
 
-Monitor the topics (Terminal 3):
+Run the smartphone node:
 
-    ros2 topic echo /number
-
-    ros2 topic echo /number_count
+    ros2 run my_cpp_pkg smartphone
